@@ -305,6 +305,19 @@ body {
     font-size: 0.9em;
 }
 
+.footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 0.75rem;
+    row-gap: 0.1rem;
+}
+
+.footer-legal {
+    white-space: nowrap;
+}
+
 /* Overlay for enlarged media */
 #media-overlay {
   position: fixed;
